@@ -1,4 +1,30 @@
-## Hi there 👋
+# 👋 Hi, I'm Dipak Mengal
+
+💻 Web Developer | Student
+🚀 Passionate about building real-world projects
+
+## 🔧 Skills
+
+* HTML, CSS, JavaScript
+* Python (Basics)
+* Git & GitHub
+
+## 📂 Projects
+
+* 🌐 Travel Tour Website
+* 🏋️ Gym Management System
+
+## 🔗 Connect with me
+
+* GitHub: https://github.com/Dipakmengal
+
+## 📈 Currently Learning
+
+* Full Stack Development
+* Data Science
+
+⭐ Keep visiting my profile!
+
 
 <!--
 **Dipakmengal/Dipakmengal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
