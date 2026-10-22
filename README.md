@@ -6,13 +6,16 @@
 ## 🔧 Skills
 
 * HTML, CSS, JavaScript
-* Python (Basics)
+* Python , java (basic)
+* SQL, Excel, DBMS
 * Git & GitHub
 
 ## 📂 Projects
 
 * 🌐 Travel Tour Website
 * 🏋️ Gym Management System
+*  Job Portal
+*  
 
 ## 🔗 Connect with me
 
@@ -20,7 +23,7 @@
 
 ## 📈 Currently Learning
 
-* Full Stack Development
+* AWS
 * Data Science
 
 ⭐ Keep visiting my profile!
